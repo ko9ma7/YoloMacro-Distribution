@@ -1,20 +1,13 @@
-# VisionFlow Studio Distribution
+# VisionFlow Studio 2.9.1
 
-This repository is the public distribution hub for **VisionFlow Studio packages and documentation**. Canonical source and builds live in [`ko9ma7/VisionFlow-Studio`](https://github.com/ko9ma7/VisionFlow-Studio). [`ko9ma7/YoloMacro`](https://github.com/ko9ma7/YoloMacro) remains the unchanged legacy source line.
+[Download for Windows x64](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.1/VisionFlow-Studio-v2.9.1-win-x64.zip) · [Checksum](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.1/VisionFlow-Studio-v2.9.1-win-x64.zip.sha256) · [Korean manual](docs/USER_MANUAL_2.9.1.md) · [Release notes](docs/VISIONFLOW_STUDIO_2.9.1.md)
 
-## Current package
+Install .NET 8 Desktop Runtime x64. Extract the entire ZIP into a new directory and run VisionFlowStudio.exe. Settings and drafts are isolated. Copy existing projects with their images and try observation mode first.
 
-- Product version: `2.7.1`
-- Vision runtime: OpenCvSharp/OpenCV `5.0.0.20260806`
-- Platform: Windows x64 with .NET 8 Desktop Runtime
-- [Verified 2.7.1 package stored in this repository](releases/visionflow-studio/2.7.1/VisionFlow-Studio-v2.7.1-win-x64.zip)
-- [SHA-256](releases/visionflow-studio/2.7.1/VisionFlow-Studio-v2.7.1-win-x64.zip.sha256) and [source manifest](releases/visionflow-studio/2.7.1/VisionFlow-Studio-v2.7.1-win-x64.manifest.json)
-- [OpenCV 5 migration details](docs/OPENCV5_MIGRATION.md)
-- [2.7.1 release notes](docs/VISIONFLOW_STUDIO_2.7.1.md)
-- [Color-invariant matching, Mini Run, and pause guide](docs/IMAGE_MATCHING_MINI_RUN_2.6.0.md)
+This release fixes rotation matching on tiny images, releases template file locks, preserves the selected overwrite path and reports why a run stopped. Automatic analysis requires at least 8×8 pixels and rotation matching requires 17×17. Use the step editor for wheel direction, repeat count and branches.
 
-Extract the complete ZIP into a new folder and run `VisionFlowStudio.exe`. Mixing individual OpenCV 4 and OpenCV 5 DLLs is unsupported. Use the published SHA-256 and JSON manifest to verify the package.
+Windows capture only. External memory reads and DLL injection are unsupported. Keep your previous installation for projects that rely on these options. Extended use and foreground switching still need field testing. Manual installation only, without code signing or automatic updates.
 
-The 2.7.1 package keeps the 2.7.0 natural cursor and Safe Click Zone behavior while adding serialized stop/restart, background-input safety, runtime-check restoration, and target HWND rebinding.
+SHA-256 `50041e8120ed31ed8786345b527aed8cdbb96a67b455762a738fe1895720d94b`
 
-Previous YoloMacro documents, screenshots, and the replaced VisionFlow OpenCV 4 assets are indexed under [`backup/`](backup/README.md), while legacy binaries remain available from the existing [v1.4.6 release](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6).
+[Previous releases](https://github.com/ko9ma7/YoloMacro-Distribution/releases) · [Activation](docs/UNIFIED_WEB_ACTIVATION.md) · [한국어](README.md)

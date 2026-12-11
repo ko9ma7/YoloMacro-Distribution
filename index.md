@@ -4,10 +4,10 @@ title: VisionFlow Studio Distribution
 
 # VisionFlow Studio Distribution
 
-**VisionFlow Studio 2.7.1 with OpenCV 5** is the current product. **YoloMacro 1.4.6** is maintained unchanged as a legacy release.
+**VisionFlow Studio 2.9.1 with OpenCV 5** is the current product. **YoloMacro 1.4.6** is maintained unchanged as a legacy release.
 
-- [Download VisionFlow Studio 2.7.1](releases/visionflow-studio/2.7.1/VisionFlow-Studio-v2.7.1-win-x64.zip)
-- [VisionFlow Studio 2.7.1 release notes](docs/VISIONFLOW_STUDIO_2.7.1.md)
+- [Download VisionFlow Studio 2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.1/VisionFlow-Studio-v2.9.1-win-x64.zip)
+- [VisionFlow Studio 2.9.1 release notes](docs/VISIONFLOW_STUDIO_2.9.1.md)
 - [OpenCV 5 migration and installation notes](docs/OPENCV5_MIGRATION.md)
 - [Color-invariant matching, Mini Run, pause, and backup guide](docs/IMAGE_MATCHING_MINI_RUN_2.6.0.md)
 - [Download legacy YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6)

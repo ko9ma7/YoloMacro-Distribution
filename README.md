@@ -1,46 +1,21 @@
-# VisionFlow Studio Distribution
+# VisionFlow Studio 2.9.1
 
-이 저장소는 **VisionFlow Studio의 공개 실행 데이터와 문서**를 제공하는 배포 허브입니다. 기준 소스와 빌드는 [`ko9ma7/VisionFlow-Studio`](https://github.com/ko9ma7/VisionFlow-Studio)에서 관리하며, [`ko9ma7/YoloMacro`](https://github.com/ko9ma7/YoloMacro)는 기존 상태의 레거시 소스로 유지합니다.
+[Windows x64 ZIP 받기](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.1/VisionFlow-Studio-v2.9.1-win-x64.zip) · [SHA-256 파일](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.1/VisionFlow-Studio-v2.9.1-win-x64.zip.sha256) · [사용 설명서](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/USER_MANUAL_2.9.1.md)
 
-## 현재 배포
+.NET 8 Desktop Runtime x64가 필요합니다. 압축 전체를 새 폴더에 풀고 **VisionFlowStudio.exe**를 실행하세요. 기존 버전과 설정 및 자동 복구 폴더를 분리했습니다. 기존 프로젝트는 이미지 폴더까지 복사한 뒤 관찰 모드로 먼저 확인하세요.
 
-- 제품 버전: `2.7.1`
-- 비전 런타임: OpenCvSharp/OpenCV `5.0.0.20260806`
-- 플랫폼: Windows x64, .NET 8 Desktop Runtime
-- 다운로드: [저장소에 검증 보관된 VisionFlow Studio 2.7.1 ZIP](releases/visionflow-studio/2.7.1/VisionFlow-Studio-v2.7.1-win-x64.zip)
-- SHA-256: [VisionFlow-Studio-v2.7.1-win-x64.zip.sha256](releases/visionflow-studio/2.7.1/VisionFlow-Studio-v2.7.1-win-x64.zip.sha256)
-- 빌드 출처: [VisionFlow-Studio-v2.7.1-win-x64.manifest.json](releases/visionflow-studio/2.7.1/VisionFlow-Studio-v2.7.1-win-x64.manifest.json)
-- 변경 내용: [VisionFlow Studio 2.7.1](docs/VISIONFLOW_STUDIO_2.7.1.md)
-- OpenCV 5 전환: [OPENCV5_MIGRATION.md](docs/OPENCV5_MIGRATION.md)
-- 색상 불변 매칭·Mini 실행·일시정지: [사용 및 검증 가이드](docs/IMAGE_MATCHING_MINI_RUN_2.6.0.md)
+## 달라진 점
 
-ZIP 전체를 새 폴더에 풀고 `VisionFlowStudio.exe`를 실행하세요. 일부 DLL만 이전 설치에 덮어쓰면 OpenCV 4/5 런타임이 섞일 수 있으므로 지원하지 않습니다. `.sha256`과 `.manifest.json`으로 다운로드 무결성과 빌드 정보를 확인할 수 있습니다.
+- 작은 그림을 찾지 못했을 때 회전 검색에서 반복이 종료되던 문제를 수정했습니다. 일반 비교는 작은 그림에도 동작합니다. 자동 분석은 8×8, 회전·크기 검색은 17×17 이상에서 사용할 수 있습니다.
+- 이미지 파일을 계속 열어 두던 문제를 수정했습니다. 기존 파일을 덮어쓸 때 선택한 위치를 유지하고 복구할 초안을 구분합니다.
+- 기본 로그와 상태줄에 종료 이유가 표시됩니다. 휠 방향과 칸 수, 동작 반복 횟수, 발견·미발견 분기는 작업을 더블클릭해 설정하세요.
 
-이번 2.7.1 실행 패키지는 2.7.0의 자연 경로 이동과 Safe Click Zone을 유지하면서 비활성 입력 전면화 방지, Stop/Start 직렬화, 실행 체크 상태 복원, 대상 HWND 자동 재연결을 추가합니다.
+## 확인할 사항
 
-## 저장소 역할
+Windows 화면 캡처를 사용하며 DLL 삽입과 외부 메모리 읽기를 지원하지 않습니다. 해당 설정을 사용하는 프로젝트는 이전 버전을 보관하세요. 실사용 환경의 장시간 반복과 다른 창의 포커스 전환은 추가 확인이 필요합니다. 수동 설치용이며 코드 서명과 자동 업데이트는 제공하지 않습니다.
 
-| 위치 | 역할 |
-|---|---|
-| `VisionFlow-Studio` | 기준 소스, 테스트, Visual Studio 솔루션, 패키지 빌드 |
-| `YoloMacro-Distribution` | 검증된 실행 ZIP, 해시, 릴리스 문서, 웹 인증 정책 |
-| `YoloMacro` | 수정하지 않는 1.4.x 레거시 소스 |
-| [`backup/`](backup/README.md) | 이전 문서·화면·OpenCV 4 배포 자산의 보존 안내 |
+ZIP SHA-256 `50041e8120ed31ed8786345b527aed8cdbb96a67b455762a738fe1895720d94b`
 
-## 공개 경로 보존
+[이전 2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)
 
-`activation/`, `manifest.json`, Pages 워크플로는 기존 설치와 인증 호환성을 위해 루트에 유지합니다. YoloMacro 1.4.6 실행 파일은 [기존 Release](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6)에서 계속 받을 수 있습니다.
-
-## 검증 기준
-
-- Release 빌드 경고 0, 오류 0
-- 보안·업데이터 18/18
-- 대상 추적·이미지 매칭 14/14 (OpenCV 5 회전·스케일, 색상 불변 구조 및 오탐 거부 포함)
-- 실행 수명 주기·비활성 입력 회귀 4/4
-- 자연 마우스 경로 회귀 검사 통과
-- 연속 저장 백업 보존과 일시정지/재개 안전 경계 회귀 통과
-- 워크플로, Action Settings UI, YOLO/AOI/OCR 품질 스모크 통과
-- NuGet 알려진 취약 패키지 없음
-- 배포 EXE 실제 실행 및 메인 화면 확인
-
-웹 인증 운영은 [UNIFIED_WEB_ACTIVATION.md](docs/UNIFIED_WEB_ACTIVATION.md)를 참고하세요.
+[변경 기록](docs/VISIONFLOW_STUDIO_2.9.1.md) · [English](README.en.md)

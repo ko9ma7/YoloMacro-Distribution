@@ -32,6 +32,6 @@
 
 Windows 화면 캡처를 사용하며 DLL 삽입과 외부 메모리 읽기를 지원하지 않습니다. 해당 설정을 사용하는 프로젝트는 이전 버전을 보관하세요. 실사용 환경의 장시간 반복과 다른 창의 포커스 전환은 추가 확인이 필요합니다. 수동 설치용이며 코드 서명과 자동 업데이트는 제공하지 않습니다.
 
-ZIP SHA-256 `d83b8c0f863f56b98efe5ce568d9adb3518244b112884afd061d6ab2e5fefe24`
+ZIP SHA-256 `371300044b5fcdae921e1e4cb2ed2512a8e37cf874fc393d177b016b720d130e`
 
-[이전 2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.1) · [2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)
+[이전 2.9.2](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.2) · [2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.1) · [2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)

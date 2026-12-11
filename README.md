@@ -1,8 +1,15 @@
-# VisionFlow Studio 2.9.2
+# VisionFlow Studio 2.9.3
+
+## 2.9.3에서 달라진 점
+
+- 스크롤 반복 사이에 일시정지를 누르면 다음 입력을 보내기 전에 기다립니다. 재개하면 남은 횟수만 진행합니다. 중지는 대기 중에도 가능합니다. 일시정지 중에도 단계의 제한 시간은 흐릅니다.
+- 새 스크롤 작업은 기본 10초에 반복 대기 합계를 더합니다. 1초 간격 15회는 대기 14초를 포함해 24초입니다. 최대 제한은 1시간입니다. 기존 작업이나 직접 설정한 시간 제한은 유지합니다. 대기만으로 제한에 도달하면 저장 전에 안내합니다.
+- **입력 없이 찾기만**을 선택했는데 뒤에 키나 클릭이 남았다면 저장을 막습니다. 추가 동작을 삭제하거나 **추가 동작만 실행**을 선택하세요. 기존 프로젝트에서 첫 입력 없이 뒤에 동작이 있으면 기존 실행 순서를 보존합니다.
+- 반복 묶음의 마지막에도 들어가던 불필요한 대기를 없앴습니다. 실행 로그의 동작 설명에서 입력한 키 원문을 뺐습니다.
 
 [이미지·키 순서 기획과 예시](docs/IMAGE_INPUT_DESIGN_2.9.2.md) · 이미지 단계에서 **키 누르기 → W S D A → 키별로 나누기**를 선택하세요. 각 키의 대기는 따로 수정할 수 있습니다. 조합키는 **키 지정**으로 입력하세요.
 
-[Windows x64 ZIP 받기](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.2/VisionFlow-Studio-v2.9.2-win-x64.zip) · [SHA-256 파일](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.2/VisionFlow-Studio-v2.9.2-win-x64.zip.sha256) · [사용 설명서](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/USER_MANUAL_2.9.2.md)
+[Windows x64 ZIP 받기](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.3/VisionFlow-Studio-v2.9.3-win-x64.zip) · [SHA-256 파일](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.3/VisionFlow-Studio-v2.9.3-win-x64.zip.sha256) · [사용 설명서](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/USER_MANUAL_2.9.3.md)
 
 .NET 8 Desktop Runtime x64가 필요합니다. 압축 전체를 새 폴더에 풀고 **VisionFlowStudio.exe**를 실행하세요. 기존 버전과 설정 및 자동 복구 폴더를 분리했습니다. 기존 프로젝트는 이미지 폴더까지 복사한 뒤 관찰 모드로 먼저 확인하세요.
 
@@ -19,8 +26,8 @@
 - **반복 횟수**에 2 이상을 입력하면 **반복 간격**이 활성화됩니다. 한 번에 1~100칸, 1~100회, 간격은 0~60초까지 입력할 수 있습니다. 마지막 입력 뒤에는 반복 간격만큼 기다리지 않습니다.
 - 파란 요약에서 총 칸 수를 확인하세요. 한 칸은 마우스 휠 한 눈금입니다. 실제 이동하는 줄 수는 대상 앱에 따라 다릅니다. 스크롤할 영역이 창 가운데가 아니라면 위치를 바꾸세요.
 - **이미지를 찾았을 때만** 스크롤하려면 이미지 단계 → 마우스 동작 → 휠 스크롤을 선택하세요. 여기서 동작 반복은 추가 키 입력까지 함께 반복합니다. **목록 반복**은 프로젝트 전체를 다시 실행합니다.
-- **시간 제한**은 반복 대기도 포함합니다. 예를 들어 1초 간격 15회는 대기만 14초이므로 상세 설정에서 기본 10초보다 긴 시간을 지정하세요. 중지를 누르면 남은 반복을 취소합니다.
-- 이전 프로젝트의 단독 스크롤은 기본 1회로 열립니다. 새 반복 설정을 보존하려면 2.9.2에서 저장하고 실행하세요. 2.9.1용 원본을 따로 보관하세요.
+- **시간 제한**은 반복 대기도 포함합니다. 예를 들어 새 작업에서 1초 간격 15회는 24초로 설정됩니다. 중지를 누르면 남은 반복을 취소합니다.
+- 이전 프로젝트의 단독 스크롤은 기본 1회로 열립니다. 새 반복 설정을 보존하려면 2.9.3에서 저장하고 실행하세요. 2.9.1용 원본을 따로 보관하세요.
 
 ## 이전 버전에서 이어진 개선
 
@@ -32,8 +39,8 @@
 
 Windows 화면 캡처를 사용하며 DLL 삽입과 외부 메모리 읽기를 지원하지 않습니다. 해당 설정을 사용하는 프로젝트는 이전 버전을 보관하세요. 실사용 환경의 장시간 반복과 다른 창의 포커스 전환은 추가 확인이 필요합니다. 수동 설치용이며 코드 서명과 자동 업데이트는 제공하지 않습니다.
 
-ZIP SHA-256 `d83b8c0f863f56b98efe5ce568d9adb3518244b112884afd061d6ab2e5fefe24`
+ZIP SHA-256 `68f7185bd22537f6052cc85a89d3fe76ed570983799788b4297a415351696262`
 
-[이전 2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.1) · [2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)
+[이전 2.9.2](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.2) · [2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.1) · [2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)
 
-[변경 기록](docs/VISIONFLOW_STUDIO_2.9.2.md) · [English](README.en.md)
+[변경 기록](docs/VISIONFLOW_STUDIO_2.9.3.md) · [English](README.en.md)

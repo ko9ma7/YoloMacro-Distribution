@@ -1,4 +1,10 @@
-# VisionFlow Studio 2.9.5
+# VisionFlow Studio 2.9.6
+
+## 캡처한 이미지에서 배경 잘라내기
+
+작업을 오른쪽 클릭하거나 작업 설정에서 **저장 이미지 자르기**를 선택하세요. 필요한 부분만 남기고 저장하면 원본은 그대로 두고 새 파일을 만듭니다. 내장 이미지 에디터에서도 **영역 자르기**를 사용할 수 있습니다. 그림 전체를 줄이려면 **비율 유지**를 켜고 원하는 픽셀 크기를 입력한 뒤 **크기 적용**을 누르세요.
+
+자른 뒤에도 검색 범위는 유지됩니다. 잘라낸 쪽에 따라 그림의 중심이 달라질 수 있으니 반복 실행 전에 찾은 위치와 클릭 지점을 확인하세요.
 
 ## 클릭 한 번으로 같은 크기 캡처하기
 
@@ -23,7 +29,7 @@
 
 [이미지·키 순서 기획과 예시](docs/IMAGE_INPUT_DESIGN_2.9.2.md) · 이미지 단계에서 **키 누르기 → W S D A → 키별로 나누기**를 선택하세요. 각 키의 대기는 따로 수정할 수 있습니다. 조합키는 **키 지정**으로 입력하세요.
 
-[Windows x64 ZIP 받기](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.5/VisionFlow-Studio-v2.9.5-win-x64.zip) · [SHA-256 파일](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.5/VisionFlow-Studio-v2.9.5-win-x64.zip.sha256) · [사용 설명서](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/USER_MANUAL_2.9.5.md)
+[Windows x64 ZIP 받기](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.6/VisionFlow-Studio-v2.9.6-win-x64.zip) · [SHA-256 파일](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.6/VisionFlow-Studio-v2.9.6-win-x64.zip.sha256) · [사용 설명서](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/USER_MANUAL_2.9.6.md)
 
 .NET 8 Desktop Runtime x64가 필요합니다. 압축 전체를 새 폴더에 풀고 **VisionFlowStudio.exe**를 실행하세요. 기존 버전과 설정 및 자동 복구 폴더를 분리했습니다. 기존 프로젝트는 이미지 폴더까지 복사한 뒤 관찰 모드로 먼저 확인하세요.
 
@@ -41,7 +47,7 @@
 - 파란 요약에서 총 칸 수를 확인하세요. 한 칸은 마우스 휠 한 눈금입니다. 실제 이동하는 줄 수는 대상 앱에 따라 다릅니다. 스크롤할 영역이 창 가운데가 아니라면 위치를 바꾸세요.
 - **이미지를 찾았을 때만** 스크롤하려면 이미지 단계 → 마우스 동작 → 휠 스크롤을 선택하세요. 여기서 동작 반복은 추가 키 입력까지 함께 반복합니다. **목록 반복**은 프로젝트 전체를 다시 실행합니다.
 - **시간 제한**은 반복 대기도 포함합니다. 예를 들어 새 작업에서 1초 간격 15회는 24초로 설정됩니다. 중지를 누르면 남은 반복을 취소합니다.
-- 이전 프로젝트의 단독 스크롤은 기본 1회로 열립니다. 새 반복 설정을 보존하려면 2.9.5에서 저장하고 실행하세요. 2.9.1용 원본을 따로 보관하세요.
+- 이전 프로젝트의 단독 스크롤은 기본 1회로 열립니다. 새 반복 설정을 보존하려면 2.9.6에서 저장하고 실행하세요. 2.9.1용 원본을 따로 보관하세요.
 
 ## 이전 버전에서 이어진 개선
 
@@ -53,8 +59,8 @@
 
 Windows 화면 캡처를 사용하며 DLL 삽입과 외부 메모리 읽기를 지원하지 않습니다. 해당 설정을 사용하는 프로젝트는 이전 버전을 보관하세요. 실사용 환경의 장시간 반복과 다른 창의 포커스 전환은 추가 확인이 필요합니다. 수동 설치용이며 코드 서명과 자동 업데이트는 제공하지 않습니다.
 
-ZIP SHA-256 `b7735c58cb2ca21e152412cd824c617a2aa65bf34a790b592bfa6d98b2087185`
+ZIP SHA-256 `cca675cf355dd2fcba246a506a9087fb73f9f8589859870f5c587e26603dcdf0`
 
-[이전 2.9.4](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.4) · [2.9.3](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.3) · [2.9.2](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.2) · [2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.1) · [2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)
+[이전 2.9.5](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.5) · [2.9.4](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.4) · [2.9.3](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.3) · [2.9.2](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.2) · [2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.1) · [2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)
 
-[변경 기록](docs/VISIONFLOW_STUDIO_2.9.5.md) · [English](README.en.md)
+[변경 기록](docs/VISIONFLOW_STUDIO_2.9.6.md) · [English](README.en.md)

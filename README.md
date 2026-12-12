@@ -1,4 +1,10 @@
-# VisionFlow Studio 2.9.4
+# VisionFlow Studio 2.9.5
+
+## 클릭 한 번으로 같은 크기 캡처하기
+
+**설정 → 새 이미지 작업 기본값 → 고정 크기 클릭**에서 가로와 세로를 픽셀로 지정하고 **기본값 저장**을 누르세요. 처음에는 드래그 방식이며 고정 크기는 32×32px로 시작합니다. 캡처 편집기에서 아이콘 중심을 클릭하면 지정한 크기의 사각형이 생깁니다. 방향키로 위치를 조정한 뒤 Enter로 저장하세요. 위치를 매번 확인할 필요가 없다면 **클릭 즉시 저장**을 켜세요.
+
+새 검색 이미지는 가로와 세로 모두 8px 이상이어야 합니다. 작은 그림은 화면에 같은 크기로 표시되고 글자나 윤곽이 뚜렷할 때 사용하세요. 회전·크기 검색에는 17×17px 이상이 필요합니다.
 
 ## 새 이미지 작업 기본값
 
@@ -8,7 +14,7 @@
 
 선택한 작업 아래에 넣거나 전체 목록 맨 끝에 붙일 수 있습니다. 선택한 작업 아래에 넣는 방식에서 폴더를 선택하면 그 안의 마지막에 추가됩니다. 기존 작업을 열거나 이미지만 다시 캡처해도 저장된 동작이 바뀌지 않습니다.
 
-## 2.9.3에서 달라진 점
+## 2.9.3의 스크롤과 입력 개선
 
 - 스크롤 반복 사이에 일시정지를 누르면 다음 입력을 보내기 전에 기다립니다. 재개하면 남은 횟수만 진행합니다. 중지는 대기 중에도 가능합니다. 일시정지 중에도 단계의 제한 시간은 흐릅니다.
 - 새 스크롤 작업은 기본 10초에 반복 대기 합계를 더합니다. 1초 간격 15회는 대기 14초를 포함해 24초입니다. 최대 제한은 1시간입니다. 기존 작업이나 직접 설정한 시간 제한은 유지합니다. 대기만으로 제한에 도달하면 저장 전에 안내합니다.
@@ -17,7 +23,7 @@
 
 [이미지·키 순서 기획과 예시](docs/IMAGE_INPUT_DESIGN_2.9.2.md) · 이미지 단계에서 **키 누르기 → W S D A → 키별로 나누기**를 선택하세요. 각 키의 대기는 따로 수정할 수 있습니다. 조합키는 **키 지정**으로 입력하세요.
 
-[Windows x64 ZIP 받기](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.4/VisionFlow-Studio-v2.9.4-win-x64.zip) · [SHA-256 파일](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.4/VisionFlow-Studio-v2.9.4-win-x64.zip.sha256) · [사용 설명서](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/USER_MANUAL_2.9.4.md)
+[Windows x64 ZIP 받기](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.5/VisionFlow-Studio-v2.9.5-win-x64.zip) · [SHA-256 파일](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.5/VisionFlow-Studio-v2.9.5-win-x64.zip.sha256) · [사용 설명서](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/USER_MANUAL_2.9.5.md)
 
 .NET 8 Desktop Runtime x64가 필요합니다. 압축 전체를 새 폴더에 풀고 **VisionFlowStudio.exe**를 실행하세요. 기존 버전과 설정 및 자동 복구 폴더를 분리했습니다. 기존 프로젝트는 이미지 폴더까지 복사한 뒤 관찰 모드로 먼저 확인하세요.
 
@@ -35,11 +41,11 @@
 - 파란 요약에서 총 칸 수를 확인하세요. 한 칸은 마우스 휠 한 눈금입니다. 실제 이동하는 줄 수는 대상 앱에 따라 다릅니다. 스크롤할 영역이 창 가운데가 아니라면 위치를 바꾸세요.
 - **이미지를 찾았을 때만** 스크롤하려면 이미지 단계 → 마우스 동작 → 휠 스크롤을 선택하세요. 여기서 동작 반복은 추가 키 입력까지 함께 반복합니다. **목록 반복**은 프로젝트 전체를 다시 실행합니다.
 - **시간 제한**은 반복 대기도 포함합니다. 예를 들어 새 작업에서 1초 간격 15회는 24초로 설정됩니다. 중지를 누르면 남은 반복을 취소합니다.
-- 이전 프로젝트의 단독 스크롤은 기본 1회로 열립니다. 새 반복 설정을 보존하려면 2.9.4에서 저장하고 실행하세요. 2.9.1용 원본을 따로 보관하세요.
+- 이전 프로젝트의 단독 스크롤은 기본 1회로 열립니다. 새 반복 설정을 보존하려면 2.9.5에서 저장하고 실행하세요. 2.9.1용 원본을 따로 보관하세요.
 
 ## 이전 버전에서 이어진 개선
 
-- 작은 그림을 찾지 못했을 때 회전 검색에서 반복이 종료되던 문제를 수정했습니다. 일반 비교는 작은 그림에도 동작합니다. 자동 분석은 8×8, 회전·크기 검색은 17×17 이상에서 사용할 수 있습니다.
+- 작은 그림에서 반복이 끝나면 로그의 종료 이유와 해당 작업의 미발견 분기를 함께 확인하세요.
 - 이미지 파일을 계속 열어 두던 문제를 수정했습니다. 기존 파일을 덮어쓸 때 선택한 위치를 유지하고 복구할 초안을 구분합니다.
 - 기본 로그와 상태줄에 종료 이유가 표시됩니다. 휠 방향과 칸 수, 동작 반복 횟수, 발견·미발견 분기는 작업을 더블클릭해 설정하세요.
 
@@ -47,8 +53,8 @@
 
 Windows 화면 캡처를 사용하며 DLL 삽입과 외부 메모리 읽기를 지원하지 않습니다. 해당 설정을 사용하는 프로젝트는 이전 버전을 보관하세요. 실사용 환경의 장시간 반복과 다른 창의 포커스 전환은 추가 확인이 필요합니다. 수동 설치용이며 코드 서명과 자동 업데이트는 제공하지 않습니다.
 
-ZIP SHA-256 `ff62cc7403ecdc8d44a2596910bdfc285705ef31ff18a96a7df87b8d63aabee1`
+ZIP SHA-256 `b7735c58cb2ca21e152412cd824c617a2aa65bf34a790b592bfa6d98b2087185`
 
-[이전 2.9.3](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.3) · [2.9.2](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.2) · [2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.1) · [2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)
+[이전 2.9.4](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.4) · [2.9.3](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.3) · [2.9.2](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.2) · [2.9.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.9.1) · [2.7.1](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v2.7.1) · [YoloMacro 1.4.6](https://github.com/ko9ma7/YoloMacro-Distribution/releases/tag/v1.4.6) · [인증 안내](https://github.com/ko9ma7/YoloMacro-Distribution/blob/main/docs/UNIFIED_WEB_ACTIVATION.md)
 
-[변경 기록](docs/VISIONFLOW_STUDIO_2.9.4.md) · [English](README.en.md)
+[변경 기록](docs/VISIONFLOW_STUDIO_2.9.5.md) · [English](README.en.md)

@@ -1,10 +1,18 @@
-# VisionFlow Studio 2.9.3
+# VisionFlow Studio 2.9.4
+
+## Defaults for new image steps
+
+In Settings → 새 이미지 작업 기본값, choose where to insert each new step, the mouse action, movement style and speed, hold time, post-action delay and repeat count. For a wheel action, choose the direction and ticks per request. Select 기본값 저장 to save. To restore the original values, select 초기값 복원 and then 기본값 저장.
+
+Select an image step without key input, then choose **선택 작업에서 가져오기 → 기본값 저장** in Settings. This keeps your insertion preference and skips extra actions.
+
+Insert below the selected step or append to the end of the root list. In selection mode, selecting a folder appends inside it. Quick image steps and new blank steps use these defaults. You can override the action in the visual target wizard. Existing steps keep their settings when you recapture an image. Version 2.9.4 keeps a separate settings profile.
 
 Repeated scrolling now honors pause before the next request. New scroll actions include the requested waits in the timeout. Existing deadlines stay unchanged. Find-only mode blocks saving when additional actions remain. Choose the sequence-only option to retain them. Action logs omit the configured key text.
 
 For an image-triggered chain, enter W S D A and split the keys into steps. Edit the delay before each key. Use key capture for chords such as Ctrl+C. [Examples and design (Korean)](docs/IMAGE_INPUT_DESIGN_2.9.2.md)
 
-[Download for Windows x64](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.3/VisionFlow-Studio-v2.9.3-win-x64.zip) · [Checksum](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.3/VisionFlow-Studio-v2.9.3-win-x64.zip.sha256) · [Korean manual](docs/USER_MANUAL_2.9.3.md) · [Release notes](docs/VISIONFLOW_STUDIO_2.9.3.md)
+[Download for Windows x64](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.4/VisionFlow-Studio-v2.9.4-win-x64.zip) · [Checksum](https://github.com/ko9ma7/YoloMacro-Distribution/releases/download/v2.9.4/VisionFlow-Studio-v2.9.4-win-x64.zip.sha256) · [Korean manual](docs/USER_MANUAL_2.9.4.md) · [Release notes](docs/VISIONFLOW_STUDIO_2.9.4.md)
 
 Install .NET 8 Desktop Runtime x64. Extract the entire ZIP into a new directory and run VisionFlowStudio.exe. Settings and drafts are isolated. Copy existing projects with their images and try observation mode first.
 
@@ -14,6 +22,6 @@ The app also fixes rotation matching on tiny images, releases template file lock
 
 Windows capture only. External memory reads and DLL injection are unsupported. Keep your previous installation for projects that rely on these options. Extended use and foreground switching still need field testing. Manual installation only, without code signing or automatic updates.
 
-SHA-256 `68f7185bd22537f6052cc85a89d3fe76ed570983799788b4297a415351696262`
+SHA-256 `ff62cc7403ecdc8d44a2596910bdfc285705ef31ff18a96a7df87b8d63aabee1`
 
 [Previous releases](https://github.com/ko9ma7/YoloMacro-Distribution/releases) · [Activation](docs/UNIFIED_WEB_ACTIVATION.md) · [한국어](README.md)
